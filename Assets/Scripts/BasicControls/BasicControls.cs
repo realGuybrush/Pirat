@@ -49,10 +49,6 @@ public class BasicMovement : MonoBehaviour
     {
     }
 
-    private void OnDestroy()
-    {
-    }
-
     ///////MOVE///////
     public void HandleMoveCommand(Vector2 direction)
     {
@@ -78,11 +74,6 @@ public class BasicMovement : MonoBehaviour
     public void HandleJumpCommand()
     {
         jumping.Jump();
-    }
-
-    protected void Run()
-    {
-        animator.SetBool("Run", movement.Run());
     }
 
     ///////PICKING UP///////
