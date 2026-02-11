@@ -1,0 +1,101 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class PlayerControls : BasicMovement
+{
+    ControlKeys keys;
+
+    [SerializeField]
+    private PlayerInput playerInputActions;
+
+    private InputAction move, jump, normalAttack;
+
+    protected override void Awaking()
+    {
+        base.Awaking();
+        keys = WorldManager.Instance.AllControlKeys;
+    }
+
+    protected override void Updating()
+    {
+        base.Updating();
+        PlayerCheckMove();
+        PlayerCheckJump();
+    }
+
+    private void OnEnable()
+    {
+        SetInputActions();
+        EnableInputActions();
+        SetEvents();
+    }
+
+    private void OnDisable()
+    {
+        RemoveEvents();
+        DisableInputActions();
+    }
+
+    private void SetInputActions()
+    {
+        move = playerInputActions.actions.FindAction("Move");
+        jump = playerInputActions.actions.FindAction("Jump");
+        normalAttack = playerInputActions.actions.FindAction("Fire");
+    }
+
+    private void EnableInputActions()
+    {
+        move!.Enable();
+        jump!.Enable();
+        normalAttack!.Enable();
+    }
+
+    private void SetEvents()
+    {
+        normalAttack!.started += StartNormalAttack;
+        normalAttack!.canceled += EndNormalAttack;
+    }
+
+    private void RemoveEvents()
+    {
+        normalAttack!.started -= StartNormalAttack;
+        normalAttack!.canceled -= EndNormalAttack;
+    }
+
+    private void DisableInputActions()
+    {
+        move!.Disable();
+        normalAttack!.Disable();
+    }
+
+    private void PlayerCheckMove()
+    {
+        HandleMoveCommand(move.ReadValue<Vector2>());
+    }
+    
+    private void PlayerCheckJump()
+    {
+        if(jump.triggered)
+            HandleJumpCommand();
+    }
+
+    private void CheckActionInput()
+    {
+        if (Input.GetKeyDown(keys.Action))
+        {
+            //if (PickUp())
+                return;
+        }
+    }
+    
+    private void StartNormalAttack(InputAction.CallbackContext context)
+    {
+        if (jumping != null && jumping.IsJumping) return;
+        Attack(true);
+    }
+    
+    private void EndNormalAttack(InputAction.CallbackContext context)
+    {
+        Attack(false);
+    }
+}
