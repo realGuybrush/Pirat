@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 [Serializable]
 public class BasicMovement : MonoBehaviour
@@ -80,7 +81,7 @@ public class BasicMovement : MonoBehaviour
         jumping.JumpIfPossible();
     }
     
-    public void HandleJumpEndCommand()
+    public void HandleJumpEndCommand(InputAction.CallbackContext context)
     {
         jumping.EndJumping();
     }

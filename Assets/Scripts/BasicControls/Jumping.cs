@@ -42,6 +42,11 @@ public class Jumping : MonoBehaviour
         }
     }
 
+    private void OnDestroy()
+    {
+        land.OnLand -= EndJumping;
+    }
+
     public void StartJumping()
     {
         if (!land.IsAirborne)

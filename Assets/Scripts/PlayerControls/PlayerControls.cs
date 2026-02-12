@@ -45,27 +45,29 @@ public class PlayerControls : BasicMovement
 
     private void EnableInputActions()
     {
-        move!.Enable();
-        jump!.Enable();
-        normalAttack!.Enable();
+        move?.Enable();
+        jump?.Enable();
+        normalAttack?.Enable();
     }
 
     private void SetEvents()
     {
-        normalAttack!.started += StartNormalAttack;
-        normalAttack!.canceled += EndNormalAttack;
+        normalAttack.started += StartNormalAttack;
+        normalAttack.canceled += EndNormalAttack;
+        jump.canceled += HandleJumpEndCommand;
     }
 
     private void RemoveEvents()
     {
-        normalAttack!.started -= StartNormalAttack;
-        normalAttack!.canceled -= EndNormalAttack;
+        normalAttack.started -= StartNormalAttack;
+        normalAttack.canceled -= EndNormalAttack;
+        jump.canceled -= HandleJumpEndCommand;
     }
 
     private void DisableInputActions()
     {
-        move!.Disable();
-        normalAttack!.Disable();
+        move?.Disable();
+        normalAttack?.Disable();
     }
 
     private void PlayerCheckMove()
@@ -80,8 +82,6 @@ public class PlayerControls : BasicMovement
             HandleJumpStartCommand();
             HandleJumpCommand();
         }
-        if(jump.WasCompletedThisDynamicUpdate())
-            HandleJumpEndCommand();
     }
 
     private void CheckActionInput()
