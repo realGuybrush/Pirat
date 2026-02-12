@@ -72,11 +72,16 @@ public class PlayerControls : BasicMovement
     {
         HandleMoveCommand(move.ReadValue<Vector2>());
     }
-    
+
     private void PlayerCheckJump()
     {
-        if(jump.triggered)
+        if (jump.IsPressed())
+        {
+            HandleJumpStartCommand();
             HandleJumpCommand();
+        }
+        if(jump.WasCompletedThisDynamicUpdate())
+            HandleJumpEndCommand();
     }
 
     private void CheckActionInput()

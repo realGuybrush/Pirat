@@ -70,10 +70,19 @@ public class BasicMovement : MonoBehaviour
         }
         animator.SetBool("Move", (direction.x != 0 || direction.y != 0) && !attacking);
     }
+    public void HandleJumpStartCommand()
+    {
+        jumping.StartJumping();
+    }
     
     public void HandleJumpCommand()
     {
-        jumping.Jump();
+        jumping.JumpIfPossible();
+    }
+    
+    public void HandleJumpEndCommand()
+    {
+        jumping.EndJumping();
     }
 
     ///////PICKING UP///////

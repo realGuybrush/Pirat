@@ -4600,8 +4600,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Jumping
   animator: {fileID: 0}
   body: {fileID: 1298232431}
-  jumpSpeed: 500
   land: {fileID: 1751395401}
+  jumpSpeed: 30
+  jumpTime: 0.3
 --- !u!1 &1751395398
 GameObject:
   m_ObjectHideFlags: 0
@@ -4679,7 +4680,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.9, y: 0.05}
+  m_Size: {x: 0.8, y: 0.05}
   m_EdgeRadius: 0
 --- !u!114 &1751395401
 MonoBehaviour:
