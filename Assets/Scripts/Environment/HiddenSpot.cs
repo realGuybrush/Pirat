@@ -1,10 +1,11 @@
 ﻿using System.Collections;
 using UnityEngine;
+using UnityEngine.Tilemaps;
 
 public class HiddenSpot : MonoBehaviour
 {
     [SerializeField]
-    private SpriteRenderer sprite;
+    private Tilemap sprite;
     
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -26,8 +27,9 @@ public class HiddenSpot : MonoBehaviour
         {
             sprite.color = new Color(sprite.color.r, sprite.color.g, sprite.color.b, sprite.color.a - 0.1f);
             yield return new WaitForSeconds(0.03f);
+            if(GlobalFuncs.AroundZero(sprite.color.a))
+                gameObject.SetActive(false);
         }
-        gameObject.SetActive(false);
     }
     
 }

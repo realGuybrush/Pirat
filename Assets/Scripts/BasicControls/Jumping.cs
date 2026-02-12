@@ -1,5 +1,4 @@
-﻿using System;
-using UnityEngine;
+﻿using UnityEngine;
 
 public class Jumping : MonoBehaviour
 {
@@ -10,22 +9,23 @@ public class Jumping : MonoBehaviour
     private Rigidbody2D body;
 
     [SerializeField]
-    private LandTrigger land;
+    private LandTrigger head, land;
     
     [SerializeField]
-    private float jumpSpeed = 100f;
+    private float jumpSpeed = 4;
 
     [SerializeField]
-    private float jumpTime = 1f;
+    private float jumpTicks = 3;
 
     private float jumpTimer;
 
     private void Awake()
     {
+        head.OnLand += EndJumping;
         land.OnLand += EndJumping;
     }
 
-    private void Update()
+    private void FixedUpdate()
     {
         JumpTimer();
     }
@@ -34,29 +34,26 @@ public class Jumping : MonoBehaviour
     {
         if (jumpTimer > 0)
         {
-            jumpTimer -= Time.deltaTime;
-            if(jumpTimer <= 0)
-            {
-                jumpTimer = 0f;
-            }
+            jumpTimer--;
         }
     }
 
     private void OnDestroy()
     {
+        head.OnLand -= EndJumping;
         land.OnLand -= EndJumping;
     }
 
     public void StartJumping()
     {
         if (!land.IsAirborne)
-            jumpTimer = jumpTime;
+            jumpTimer = jumpTicks;
     }
     
     public void JumpIfPossible()
     {
-        if (jumpTimer <= 0f) return;
-        body.AddForce(Vector2.up * jumpSpeed);
+        if (jumpTimer <= 0) return;
+        body.linearVelocity += new Vector2(0, jumpSpeed);
         if (animator == null) return;
         animator.SetBoolTemporarily("Jump", true);
         animator.SetBool("Airborne", true);
@@ -66,7 +63,7 @@ public class Jumping : MonoBehaviour
 
     public void EndJumping()
     {
-        jumpTimer = 0f;
+        jumpTimer = 0;
     }
 
     public bool IsJumping => land.IsAirborne;
