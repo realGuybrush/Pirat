@@ -8,6 +8,9 @@ public class BasicMovement : MonoBehaviour
 {
     [SerializeField]
     protected AnimatorController animator;
+
+    [SerializeField]
+    protected Transform visualPart;
     
     [SerializeField]
     private StatsController stats;
@@ -31,6 +34,8 @@ public class BasicMovement : MonoBehaviour
 
     private List<Item> pickableItems = new List<Item>();
 
+    private Vector3 flipAngle = new Vector3(0f, 180f, 0f);
+    
     private void Awake()
     {
         Awaking();
@@ -61,15 +66,11 @@ public class BasicMovement : MonoBehaviour
     private void SetMovingAnimation(Vector2 direction)
     {
         if (animator == null) return;
-        bool isXGreater = Math.Abs(direction.x) > Math.Abs(direction.y);
-        if(direction.x != 0 || direction.y != 0)
-        {
-            animator.SetBool("Up", direction.y > 0 && !isXGreater);
-            animator.SetBool("Down", direction.y < 0 && !isXGreater);
-            animator.SetBool("Right", direction.x > 0 && isXGreater);
-            animator.SetBool("Left", direction.x < 0 && isXGreater);
-        }
-        animator.SetBool("Move", (direction.x != 0 || direction.y != 0) && !attacking);
+        if (direction.x < 0 && GlobalFuncs.AroundZero(visualPart.eulerAngles.y))
+            visualPart.Rotate(-flipAngle);
+        if (direction.x > 0 && (visualPart.eulerAngles.y > 179f && visualPart.eulerAngles.y < 181f))
+            visualPart.Rotate(flipAngle);
+        animator.SetBool("Move", direction.x != 0);
     }
     public void HandleJumpStartCommand()
     {

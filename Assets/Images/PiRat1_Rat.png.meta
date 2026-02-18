@@ -1,0 +1,410 @@
+fileFormatVersion: 2
+guid: 07829aa27d9540545b1007e5ddd4b85f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4840432421658572457
+    second: PiRat1_Rat_0
+  - first:
+      213: -2303444578185826663
+    second: PiRat1_Rat_1
+  - first:
+      213: 3698165826497049473
+    second: PiRat1_Rat_2
+  - first:
+      213: -897642471669477560
+    second: PiRat1_Rat_3
+  - first:
+      213: 5772870363084100330
+    second: PiRat1_Rat_4
+  - first:
+      213: 8809035617438696170
+    second: PiRat1_Rat_5
+  - first:
+      213: -4383661576995079928
+    second: PiRat1_Rat_6
+  - first:
+      213: -1930376893742483084
+    second: PiRat1_Rat_7
+  - first:
+      213: -7206563349168972212
+    second: PiRat1_Rat_8
+  - first:
+      213: -5928330797588849073
+    second: PiRat1_Rat_9
+  - first:
+      213: 8393222283705259323
+    second: PiRat1_Rat_10
+  - first:
+      213: 936536666624416807
+    second: PiRat1_Rat_11
+  - first:
+      213: 7966660287941058085
+    second: PiRat1_Rat_12
+  - first:
+      213: -2600129175966674642
+    second: PiRat1_Rat_13
+  - first:
+      213: 5805758093877424802
+    second: PiRat1_Rat_14
+  - first:
+      213: 4995152242110774365
+    second: PiRat1_Rat_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PiRat1_RatBody
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1998
+        width: 402
+        height: 402
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a63e3c44abac2340800000000000000
+      internalID: 4840432421658572457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PiRat1_RatFarEar
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1998
+        width: 402
+        height: 402
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e2f6d3c558800e0800000000000000
+      internalID: -2303444578185826663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PiRat1_RatNearEar
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1998
+        width: 402
+        height: 402
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18378d8b936825330800000000000000
+      internalID: 3698165826497049473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PiRat1_RatEyes
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1998
+        width: 402
+        height: 402
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f46dc8deeea83f0800000000000000
+      internalID: -897642471669477560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PiRat1_RatWhiskers
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 1998
+        width: 402
+        height: 402
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2120e520b5d1050800000000000000
+      internalID: 5772870363084100330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PiRat1_RatTail
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1596
+        width: 402
+        height: 402
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae28237c83bff3a70800000000000000
+      internalID: 8809035617438696170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PiRat1_RatNearArm
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 2133
+        width: 137
+        height: 67
+      alignment: 9
+      pivot: {x: 0.90725684, y: 0.8149778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8012c5165bc00d4eb70418b81fedf3f
+      internalID: -136854169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PiRat1_RatFarArm
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 2156
+        width: 144
+        height: 60
+      alignment: 9
+      pivot: {x: 0.09190708, y: 0.5513061}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99380534a141d4146b05a03811036765
+      internalID: 1173158448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PiRat1_RatNearLeg
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 2000
+        width: 95
+        height: 103
+      alignment: 9
+      pivot: {x: 0.41715923, y: 0.85424805}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0600ab59c374ac749aab26ee98bea95b
+      internalID: -1028364344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PiRat1_RatFarLeg
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 2002
+        width: 98
+        height: 109
+      alignment: 9
+      pivot: {x: 0.38684332, y: 0.8478758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47cd19291d4639d44857904300dda221
+      internalID: -663998031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f5c2c37bac7f5b54db768da875b2f25b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":402.0,"y":402.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      PiRat1_RatBody: 4840432421658572457
+      PiRat1_RatEyes: -897642471669477560
+      PiRat1_RatFarArm: 1173158448
+      PiRat1_RatFarEar: -2303444578185826663
+      PiRat1_RatFarLeg: -663998031
+      PiRat1_RatNearArm: -136854169
+      PiRat1_RatNearEar: 3698165826497049473
+      PiRat1_RatNearLeg: -1028364344
+      PiRat1_RatTail: 8809035617438696170
+      PiRat1_RatWhiskers: 5772870363084100330
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

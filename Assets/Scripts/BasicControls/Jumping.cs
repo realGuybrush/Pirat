@@ -22,10 +22,10 @@ public class Jumping : MonoBehaviour
     private void Awake()
     {
         head.OnLand += EndJumping;
-        land.OnLand += EndJumping;
+        land.OnLand += Land;
     }
 
-    private void FixedUpdate()
+    private void Update()
     {
         JumpTimer();
     }
@@ -41,21 +41,24 @@ public class Jumping : MonoBehaviour
     private void OnDestroy()
     {
         head.OnLand -= EndJumping;
-        land.OnLand -= EndJumping;
+        land.OnLand -= Land;
     }
 
     public void StartJumping()
     {
         if (!land.IsAirborne)
+        {
             jumpTimer = jumpTicks;
+            if (animator == null) return;
+            animator.SetBoolTemporarily("Jump", true);
+        }
     }
     
     public void JumpIfPossible()
     {
         if (jumpTimer <= 0) return;
-        body.linearVelocity += new Vector2(0, jumpSpeed);
+        body.linearVelocityY = jumpSpeed;
         if (animator == null) return;
-        animator.SetBoolTemporarily("Jump", true);
         animator.SetBool("Airborne", true);
     }
 
@@ -64,6 +67,13 @@ public class Jumping : MonoBehaviour
     public void EndJumping()
     {
         jumpTimer = 0;
+    }
+
+    private void Land()
+    {
+        EndJumping();
+        if (animator == null) return;
+        animator.SetBool("Airborne", false);
     }
 
     public bool IsJumping => land.IsAirborne;
